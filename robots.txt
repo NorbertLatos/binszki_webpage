@@ -1,2 +1,5 @@
 User-agent: Googlebot-Image
 Disallow: /hatter.png
+Disallow: /binszki_hajo_favicon.png
+Disallow: /binszki_logo.png
+Disallow: /binszki_vizisi.jpg
